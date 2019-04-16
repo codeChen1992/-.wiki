@@ -1,5 +1,17 @@
 https://www.cnblogs.com/lww930/p/5715401.html
 
+yum install ruby
+
+yum install rubygems
+
+gem install redis -v 3.0.0
+
+ 
+
+环境安装完，就可以继续了
+
+./redis-trib.rb  create --replicas 1 127.0.0.1:7000 127.0.0.1:7001 127.0.0.1:7002 127.0.0.1:7003 127.0.0.1:7004 127.0.0.1:7005
+
 https://blog.csdn.net/zhangcongyi420/article/details/84191873
 
 https://www.cnblogs.com/mracale/p/5799255.html
