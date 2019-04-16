@@ -1,3 +1,6 @@
+https://www.cnblogs.com/jerrylz/p/5650213.html
+解决编译错误
+
 https://www.cnblogs.com/lww930/p/5715401.html
 
 yum install ruby
